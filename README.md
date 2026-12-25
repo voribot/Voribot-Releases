@@ -4,13 +4,15 @@ Windows x64 开发预览版 0.0.9-dev.1，Copyright 2026 GuoShilei。
 
 将下面第一句话交给宿主 Agent：
 
-> 请阅读 https://github.com/vip135/Voribot-Releases/blob/main/INSTALL.md，为当前项目安装并初始化 Voribot，接入 Codex MCP 并完成自检。
+> 请阅读 https://github.com/voribot/Voribot-Releases/blob/main/INSTALL.md，为当前项目安装并初始化 Voribot，接入 Codex MCP 并完成自检。
 
 重载 MCP 后输入第二句话：
 
 > 先确认 Voribot MCP 已接入，再读取有效规则，为当前项目建立索引，完成暂存、提交和结果验证。
 
-[固定版本安装说明与摘要](INSTALL.md) · [预览下载](https://github.com/vip135/Voribot-Releases/releases/tag/v0.0.9-dev.1)
+2026-12-25账号迁移后的安装采用“新地址下载三项固定资产，再用原始描述和ZIP本地验签”，Windows CI已通过。请按下方新版说明操作，原已发布二进制资产不覆盖。
+
+[固定版本安装说明与摘要](INSTALL.md) · [预览下载](https://github.com/voribot/Voribot-Releases/releases/tag/v0.0.9-dev.1)
 
 九个 MCP 工具、索引暂存/提交、范围治理、数据库元数据快照、关系/影响查询和可选本机面板。宿主内使用无需另配模型 Key；独立模型和浏览器均为可选。
 
